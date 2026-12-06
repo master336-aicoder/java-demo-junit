@@ -1,0 +1,383 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.example.junit:junit-demo >--------------------
+[INFO] Building junit-demo 1.0.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ junit-demo ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.1:compile (default-compile) @ junit-demo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ junit-demo ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.1:testCompile (default-testCompile) @ junit-demo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 23 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] /C:/Users/Administrator/WorkBuddy/2026-12-02-08-58-24/junit-demo/src/test/java/com/example/junit/springboot/HttpIntegrationTest.java: C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo\src\test\java\com\example\junit\springboot\HttpIntegrationTest.java使用了未经检查或不安全的操作。
+[INFO] /C:/Users/Administrator/WorkBuddy/2026-12-02-08-58-24/junit-demo/src/test/java/com/example/junit/springboot/HttpIntegrationTest.java: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.5.4:test (default-test) @ junit-demo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.junit.jupiter.AssertionsTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.417 s -- in com.example.junit.jupiter.AssertionsTest
+[INFO] Running com.example.junit.jupiter.AssumptionsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.example.junit.jupiter.AssumptionsTest
+[INFO] Running com.example.junit.jupiter.ConditionalTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.187 s -- in com.example.junit.jupiter.ConditionalTest
+[INFO] Running com.example.junit.jupiter.DynamicRepeatTimeoutTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.584 s -- in com.example.junit.jupiter.DynamicRepeatTimeoutTest
+[INFO] Running com.example.junit.jupiter.ExtensionShowcaseTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.081 s -- in com.example.junit.jupiter.ExtensionShowcaseTest
+[INFO] Running com.example.junit.jupiter.LifecycleTest
+[INFO] Running com.example.junit.jupiter.LifecycleTest$NestedScopes
+[WARNING] Tests run: 6, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.004 s -- in com.example.junit.jupiter.LifecycleTest$NestedScopes
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.177 s -- in com.example.junit.jupiter.LifecycleTest
+[INFO] Running com.example.junit.jupiter.ParameterizedSourcesTest
+[INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.536 s -- in com.example.junit.jupiter.ParameterizedSourcesTest
+[INFO] Running com.example.junit.jupiter.TemplateAndParallelTest
+[INFO] Running com.example.junit.jupiter.TemplateAndParallelTest$ParallelExamples
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.example.junit.jupiter.TemplateAndParallelTest$ParallelExamples
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in com.example.junit.jupiter.TemplateAndParallelTest
+[INFO] Running com.example.junit.mockito.MockitoShowcaseTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (D:\maven\repo\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.742 s -- in com.example.junit.mockito.MockitoShowcaseTest
+[INFO] Running com.example.junit.springboot.ApplicationEventsTest
+13:07:14.651 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.junit.springboot.ApplicationEventsTest]: ApplicationEventsTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:07:15.112 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.junit.JunitDemoApplication for test class com.example.junit.springboot.ApplicationEventsTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:16.575+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ApplicationEventsTest   : Starting ApplicationEventsTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:16.583+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ApplicationEventsTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:18.773+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T13:07:18.976+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 170 ms. Found 1 JPA repository interface.
+2026-12-06T13:07:20.358+08:00  INFO 1380 --- [junit-demo] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T13:07:20.618+08:00  INFO 1380 --- [junit-demo] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-12-06T13:07:20.750+08:00  INFO 1380 --- [junit-demo] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T13:07:21.099+08:00  INFO 1380 --- [junit-demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T13:07:21.188+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T13:07:21.710+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:junitdemo user=SA
+2026-12-06T13:07:21.717+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T13:07:21.862+08:00  INFO 1380 --- [junit-demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T13:07:23.385+08:00  INFO 1380 --- [junit-demo] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T13:07:23.468+08:00  INFO 1380 --- [junit-demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T13:07:25.377+08:00  INFO 1380 --- [junit-demo] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T13:07:28.758+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ApplicationEventsTest   : Started ApplicationEventsTest in 13.194 seconds (process running for 23.162)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.75 s -- in com.example.junit.springboot.ApplicationEventsTest
+[INFO] Running com.example.junit.springboot.ContextLifecycleTest
+2026-12-06T13:07:28.902+08:00  INFO 1380 --- [junit-demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.junit.springboot.ContextLifecycleTest]: ContextLifecycleTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T13:07:28.917+08:00  INFO 1380 --- [junit-demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.junit.JunitDemoApplication for test class com.example.junit.springboot.ContextLifecycleTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:29.132+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ContextLifecycleTest    : Starting ContextLifecycleTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:29.133+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ContextLifecycleTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:29.858+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T13:07:29.916+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 56 ms. Found 1 JPA repository interface.
+2026-12-06T13:07:30.117+08:00  INFO 1380 --- [junit-demo] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T13:07:30.128+08:00  INFO 1380 --- [junit-demo] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T13:07:30.155+08:00  INFO 1380 --- [junit-demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T13:07:30.157+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-06T13:07:30.160+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:junitdemo user=SA
+2026-12-06T13:07:30.161+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-06T13:07:30.162+08:00  INFO 1380 --- [junit-demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T13:07:30.243+08:00  INFO 1380 --- [junit-demo] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T13:07:30.255+08:00  INFO 1380 --- [junit-demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T13:07:30.576+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ContextLifecycleTest    : Started ContextLifecycleTest in 1.645 seconds (process running for 24.979)
+2026-12-06T13:07:30.631+08:00  INFO 1380 --- [junit-demo] [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T13:07:30.666+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-06T13:07:30.758+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:30.867+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ContextLifecycleTest    : Starting ContextLifecycleTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:30.868+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ContextLifecycleTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:31.339+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T13:07:31.388+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 1 JPA repository interface.
+2026-12-06T13:07:31.573+08:00  INFO 1380 --- [junit-demo] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T13:07:31.588+08:00  INFO 1380 --- [junit-demo] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T13:07:31.618+08:00  INFO 1380 --- [junit-demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T13:07:31.621+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-06T13:07:31.623+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn15: url=jdbc:h2:mem:junitdemo user=SA
+2026-12-06T13:07:31.624+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-06T13:07:31.626+08:00  INFO 1380 --- [junit-demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T13:07:31.714+08:00  INFO 1380 --- [junit-demo] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T13:07:31.721+08:00  INFO 1380 --- [junit-demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T13:07:31.976+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.ContextLifecycleTest    : Started ContextLifecycleTest in 1.211 seconds (process running for 26.379)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.093 s -- in com.example.junit.springboot.ContextLifecycleTest
+[INFO] Running com.example.junit.springboot.DataJpaSliceTest
+2026-12-06T13:07:32.009+08:00  INFO 1380 --- [junit-demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.junit.springboot.DataJpaSliceTest]: DataJpaSliceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T13:07:32.074+08:00  INFO 1380 --- [junit-demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.junit.JunitDemoApplication for test class com.example.junit.springboot.DataJpaSliceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:32.150+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.DataJpaSliceTest    : Starting DataJpaSliceTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:32.151+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.DataJpaSliceTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:32.507+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T13:07:32.569+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 58 ms. Found 1 JPA repository interface.
+2026-12-06T13:07:32.606+08:00  INFO 1380 --- [junit-demo] [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-06T13:07:32.667+08:00  INFO 1380 --- [junit-demo] [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:ff772329-48ed-4647-b1d0-572bb6e5a485;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-06T13:07:32.718+08:00  INFO 1380 --- [junit-demo] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T13:07:32.729+08:00  INFO 1380 --- [junit-demo] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T13:07:32.757+08:00  INFO 1380 --- [junit-demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T13:07:32.762+08:00  INFO 1380 --- [junit-demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseFactory$EmbeddedDataSourceProxy@6a9c8f4']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T13:07:32.839+08:00  INFO 1380 --- [junit-demo] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists app_user cascade 
+Hibernate: create table app_user (age integer not null, created_at timestamp(6) with time zone not null, id bigint generated by default as identity, email varchar(255) not null unique, name varchar(255) not null, primary key (id))
+2026-12-06T13:07:32.845+08:00  INFO 1380 --- [junit-demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T13:07:32.942+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.DataJpaSliceTest    : Started DataJpaSliceTest in 0.861 seconds (process running for 27.345)
+Hibernate: insert into app_user (age,created_at,email,name,id) values (?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.age,u1_0.created_at,u1_0.email,u1_0.name from app_user u1_0 where u1_0.email=?
+Hibernate: select count(*) from app_user u1_0
+Hibernate: select count(*) from app_user u1_0
+Hibernate: insert into app_user (age,created_at,email,name,id) values (?,?,?,?,default)
+Hibernate: insert into app_user (age,created_at,email,name,id) values (?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.age,u1_0.created_at,u1_0.email,u1_0.name from app_user u1_0 where u1_0.email=?
+Hibernate: select count(u1_0.id) from app_user u1_0 where u1_0.age>=?
+Hibernate: select u1_0.id,u1_0.age,u1_0.created_at,u1_0.email,u1_0.name from app_user u1_0 where u1_0.email=?
+Hibernate: select count(u1_0.id) from app_user u1_0 where u1_0.age>=?
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.807 s -- in com.example.junit.springboot.DataJpaSliceTest
+[INFO] Running com.example.junit.springboot.HttpIntegrationTest
+2026-12-06T13:07:33.823+08:00  INFO 1380 --- [junit-demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.junit.springboot.HttpIntegrationTest]: HttpIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T13:07:33.827+08:00  INFO 1380 --- [junit-demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.junit.JunitDemoApplication for test class com.example.junit.springboot.HttpIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:33.925+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.HttpIntegrationTest     : Starting HttpIntegrationTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:33.925+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.HttpIntegrationTest     : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:34.598+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T13:07:34.659+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 1 JPA repository interface.
+2026-12-06T13:07:35.306+08:00  INFO 1380 --- [junit-demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-06T13:07:35.358+08:00  INFO 1380 --- [junit-demo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T13:07:35.358+08:00  INFO 1380 --- [junit-demo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-06T13:07:35.507+08:00  INFO 1380 --- [junit-demo] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-06T13:07:35.508+08:00  INFO 1380 --- [junit-demo] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1578 ms
+2026-12-06T13:07:35.675+08:00  INFO 1380 --- [junit-demo] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T13:07:35.685+08:00  INFO 1380 --- [junit-demo] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T13:07:35.708+08:00  INFO 1380 --- [junit-demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T13:07:35.710+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-06T13:07:35.712+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection conn33: url=jdbc:h2:mem:junitdemo user=SA
+2026-12-06T13:07:35.714+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-06T13:07:35.716+08:00  INFO 1380 --- [junit-demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T13:07:35.776+08:00  INFO 1380 --- [junit-demo] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T13:07:35.783+08:00  INFO 1380 --- [junit-demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T13:07:36.127+08:00  INFO 1380 --- [junit-demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 5537 (http) with context path '/'
+2026-12-06T13:07:36.136+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.HttpIntegrationTest     : Started HttpIntegrationTest in 2.3 seconds (process running for 30.54)
+2026-12-06T13:07:36.424+08:00  INFO 1380 --- [junit-demo] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T13:07:36.425+08:00  INFO 1380 --- [junit-demo] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T13:07:36.426+08:00  INFO 1380 --- [junit-demo] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.925 s -- in com.example.junit.springboot.HttpIntegrationTest
+[INFO] Running com.example.junit.springboot.JdbcSliceTest
+2026-12-06T13:07:36.758+08:00  INFO 1380 --- [junit-demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.junit.springboot.JdbcSliceTest]: JdbcSliceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T13:07:36.791+08:00  INFO 1380 --- [junit-demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.junit.JunitDemoApplication for test class com.example.junit.springboot.JdbcSliceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:36.890+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.JdbcSliceTest       : Starting JdbcSliceTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:36.890+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.JdbcSliceTest       : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:37.205+08:00  INFO 1380 --- [junit-demo] [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-06T13:07:37.242+08:00  INFO 1380 --- [junit-demo] [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:8fad3aea-dc91-4f70-8b26-77f6ccbb532e;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-06T13:07:37.265+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.JdbcSliceTest       : Started JdbcSliceTest in 0.465 seconds (process running for 31.67)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.562 s -- in com.example.junit.springboot.JdbcSliceTest
+[INFO] Running com.example.junit.springboot.JsonSliceTest
+2026-12-06T13:07:37.329+08:00  INFO 1380 --- [junit-demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.junit.springboot.JsonSliceTest]: JsonSliceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T13:07:37.353+08:00  INFO 1380 --- [junit-demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.junit.JunitDemoApplication for test class com.example.junit.springboot.JsonSliceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:37.429+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.JsonSliceTest       : Starting JsonSliceTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:37.430+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.JsonSliceTest       : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:37.706+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.JsonSliceTest       : Started JsonSliceTest in 0.348 seconds (process running for 32.11)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.567 s -- in com.example.junit.springboot.JsonSliceTest
+[INFO] Running com.example.junit.springboot.OutputCaptureTest
+captured-stderr-junit-demo
+captured-stdout-junit-demo
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in com.example.junit.springboot.OutputCaptureTest
+[INFO] Running com.example.junit.springboot.RestClientSliceTest
+2026-12-06T13:07:37.926+08:00  INFO 1380 --- [junit-demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.junit.springboot.RestClientSliceTest]: RestClientSliceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T13:07:37.958+08:00  INFO 1380 --- [junit-demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.junit.JunitDemoApplication for test class com.example.junit.springboot.RestClientSliceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:38.049+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.RestClientSliceTest     : Starting RestClientSliceTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:38.049+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.RestClientSliceTest     : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:38.417+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.RestClientSliceTest     : Started RestClientSliceTest in 0.45 seconds (process running for 32.82)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.522 s -- in com.example.junit.springboot.RestClientSliceTest
+[INFO] Running com.example.junit.springboot.SpringBootContextTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:38.590+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.SpringBootContextTest   : Starting SpringBootContextTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:38.591+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.SpringBootContextTest   : The following 1 profile is active: "test"
+2026-12-06T13:07:39.074+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T13:07:39.118+08:00  INFO 1380 --- [junit-demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 1 JPA repository interface.
+2026-12-06T13:07:39.306+08:00  INFO 1380 --- [junit-demo] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T13:07:39.314+08:00  INFO 1380 --- [junit-demo] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T13:07:39.338+08:00  INFO 1380 --- [junit-demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T13:07:39.340+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-12-06T13:07:39.341+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection conn45: url=jdbc:h2:mem:junitdemo user=SA
+2026-12-06T13:07:39.341+08:00  INFO 1380 --- [junit-demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-12-06T13:07:39.343+08:00  INFO 1380 --- [junit-demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T13:07:39.404+08:00  INFO 1380 --- [junit-demo] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T13:07:39.410+08:00  INFO 1380 --- [junit-demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T13:07:39.668+08:00  INFO 1380 --- [junit-demo] [           main] c.e.j.springboot.SpringBootContextTest   : Started SpringBootContextTest in 1.164 seconds (process running for 34.072)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.294 s -- in com.example.junit.springboot.SpringBootContextTest
+[INFO] Running com.example.junit.springboot.WebMvcSliceTest
+2026-12-06T13:07:39.771+08:00  INFO 1380 --- [junit-demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.junit.springboot.WebMvcSliceTest]: WebMvcSliceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T13:07:39.811+08:00  INFO 1380 --- [junit-demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.junit.JunitDemoApplication for test class com.example.junit.springboot.WebMvcSliceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-06T13:07:39.905+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.WebMvcSliceTest     : Starting WebMvcSliceTest using Java 21.0.2 with PID 1380 (started by Administrator in C:\Users\Administrator\WorkBuddy\2026-12-02-08-58-24\junit-demo)
+2026-12-06T13:07:39.906+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.WebMvcSliceTest     : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T13:07:40.617+08:00  INFO 1380 --- [junit-demo] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T13:07:40.619+08:00  INFO 1380 --- [junit-demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T13:07:40.619+08:00  INFO 1380 --- [junit-demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-06T13:07:40.637+08:00  INFO 1380 --- [junit-demo] [           main] c.e.junit.springboot.WebMvcSliceTest     : Started WebMvcSliceTest in 0.819 seconds (process running for 35.041)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.088 s -- in com.example.junit.springboot.WebMvcSliceTest
+[INFO] Running com.example.junit.suiteonly.SuiteAlphaTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.example.junit.suiteonly.SuiteAlphaTest
+[INFO] Running com.example.junit.suiteonly.SuiteBetaTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.example.junit.suiteonly.SuiteBetaTest
+[INFO] Running com.example.junit.jupiter.SuiteDemoTest
+[INFO] Running com.example.junit.suiteonly.SuiteAlphaTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.example.junit.suiteonly.SuiteAlphaTest
+[INFO] Running com.example.junit.suiteonly.SuiteBetaTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.example.junit.suiteonly.SuiteBetaTest
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.034 s -- in com.example.junit.jupiter.SuiteDemoTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 142, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  46.860 s
+[INFO] Finished at: 2026-12-06T13:07:41+08:00
+[INFO] ------------------------------------------------------------------------

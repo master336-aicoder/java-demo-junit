@@ -1,0 +1,35 @@
+# ---- Maven build output (never commit) ----
+**/target/
+*.class
+*.jar
+*.war
+
+# ---- Local verification workspace (scripts, local-only copies) ----
+_verify/
+
+# ---- WorkBuddy project data (never commit) ----
+.workbuddy/
+
+# ---- IDE / OS ----
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
+
+# ---- Logs & temp ----
+*.log
+verify.log
+clean-verify.log
+*.tmp
+*.bak
+
+# ---- Secrets: never commit local env / override files ----
+.env
+*.env
+application-local.yml
+application-local.yaml
+application-secret.yml

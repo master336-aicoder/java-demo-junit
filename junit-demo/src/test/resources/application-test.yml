@@ -1,0 +1,5 @@
+quote:
+  base-url: https://test.example.com
+
+demo:
+  profile-marker: from-application-test-yml

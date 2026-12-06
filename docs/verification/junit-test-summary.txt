@@ -1,0 +1,94 @@
+# java-demo-junit · 验证汇总（2026-12-06）
+
+## 环境
+
+| 项 | 值 |
+| --- | --- |
+| OS | Windows 11（Git Bash） |
+| JDK | 21.0.2，`JAVA_HOME=D:\Programs\Java\jdk-21` |
+| Maven | 3.6.3，`D:\Programs\apache-maven-3.6.3\bin\mvn.cmd`，本地仓库 `D:\maven\repo` |
+| Spring Boot | 3.5.16（Spring Framework 6.2.19） |
+| JUnit | Jupiter 5.12.2 / Platform 1.12.2 |
+| Mockito | 5.17.0；AssertJ 3.27.7；H2 2.3.232；Hibernate 6.6.53.Final |
+| Surefire | 3.5.4；maven-compiler-plugin 3.14.1 |
+
+## 主验证命令
+
+```bash
+cd junit-demo
+"D:/Programs/apache-maven-3.6.3/bin/mvn.cmd" -B -Dstyle.color=never test
+```
+
+## 结果
+
+```text
+[INFO] Compiling 13 source files with javac [debug parameters release 21] to target\classes
+[INFO] Compiling 23 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] Results:
+[WARNING] Tests run: 142, Failures: 0, Errors: 0, Skipped: 1
+[INFO] BUILD SUCCESS
+```
+
+`Skipped: 1` 来源：`LifecycleTest.intentionallyDisabled()`，注解为
+`@Disabled("演示 @Disabled：该方法会被计入 skipped，不参与失败判定")`。
+`grep -rn "<skipped" target/surefire-reports/` 只命中该用例所在的 XML。
+
+## 逐用例复核（不受 Surefire 容器 tests=0 影响）
+
+```bash
+python -c "
+import glob,re
+t=s=f=e=0
+for p in glob.glob('target/surefire-reports/TEST-*.xml'):
+    x=open(p,encoding='utf-8',errors='replace').read()
+    t+=len(re.findall(r'<testcase\b',x)); s+=len(re.findall(r'<skipped\b',x))
+    f+=len(re.findall(r'<failure\b',x)); e+=len(re.findall(r'<error\b',x))
+print('testcase=%d skipped=%d failures=%d errors=%d'%(t,s,f,e))
+"
+# 输出：testcase=142 skipped=1 failures=0 errors=0
+```
+
+## 各测试类用例数（来自 TEST-*.xml 的 <testcase> 计数）
+
+```text
+AssertionsTest                      7      SpringBootContextTest             4
+AssumptionsTest                     3      WebMvcSliceTest                   4
+ConditionalTest                     9      DataJpaSliceTest                  4
+DynamicRepeatTimeoutTest           16      JsonSliceTest                     3
+ExtensionShowcaseTest               5      ContextLifecycleTest              3
+LifecycleTest                       6      HttpIntegrationTest               2
+ParameterizedSourcesTest           56      OutputCaptureTest                 2
+SuiteDemoTest                       2      ApplicationEventsTest             1
+TemplateAndParallelTest             6      JdbcSliceTest                     1
+MockitoShowcaseTest                 5      RestClientSliceTest               1
+SuiteAlphaTest / SuiteBetaTest      2      --------------------------------
+                                         合计                            142
+```
+
+## 构建过程中真实遇到并修复的问题（4 个，均未靠改断言回避）
+
+1. `InvocationInterceptor.interceptTestMethod` 签名写错：5.12.2 真实签名是
+   `void interceptTestMethod(InvocationInterceptor.Invocation<Void>, ReflectiveInvocationContext<Method>, ExtensionContext)`，
+   `Invocation` 是嵌套接口、返回 `void`。用 `javap` 核对后修正。
+2. `MockitoSettings` 实际包为 `org.mockito.junit.jupiter`（非 `org.mockito`），用 `jar tf` 确认。
+3. 方法级 `@ExtendWith`（含组合注解）注册过晚，收不到 `BeforeAllCallback`；
+   改为类级注册后真实触发。
+4. 类级注解引用本类的嵌套扩展类导致 `javac` 「找不到符号」；
+   把 `TraceExtension` 拆到独立编译单元 `jupiter/support/TraceExtension.java`。
+
+## 两个工具层面的真实现象（非代码缺陷）
+
+5. Surefire 3.5.4 对含 `@Nested` / `@TestTemplate` / `@Suite` 的容器类，
+   XML 头写 `tests="0"`，但 `<testcase>` 齐全；以 `Tests run` 汇总或 `<testcase>` 计数为准。
+6. `@Suite` 与 Surefire 直接发现重复执行被选中的类（SuiteAlphaTest / SuiteBetaTest 各跑两次）。
+
+## 复核命令
+
+```bash
+cd junit-demo
+"D:/Programs/apache-maven-3.6.3/bin/mvn.cmd" -B clean test
+"D:/Programs/apache-maven-3.6.3/bin/mvn.cmd" -B -Dtest=ParameterizedSourcesTest test
+"D:/Programs/apache-maven-3.6.3/bin/mvn.cmd" -B -Dtest='WebMvcSliceTest#getReturnsJsonDocument' test
+```
+
+原始全量输出见同目录 `junit-build-final.txt`（40 KB）。
